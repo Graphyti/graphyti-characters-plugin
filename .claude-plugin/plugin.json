@@ -1,0 +1,36 @@
+{
+  "name": "graphyti-characters",
+  "displayName": "Graphyti Characters",
+  "version": "1.0.0",
+  "description": "Rig any 3D character (body and ARKit face), animate it, lip-sync it to a voice clip, drive its face from your webcam, and export GLB, FBX or .blend. Runs locally with Blender.",
+  "author": {
+    "name": "Graphyti",
+    "url": "https://github.com/Graphyti"
+  },
+  "homepage": "https://pypi.org/project/graphyti-characters/",
+  "repository": "https://github.com/Graphyti/graphyti-characters-plugin",
+  "license": "LicenseRef-Graphyti-Proprietary",
+  "keywords": [
+    "3d",
+    "character",
+    "rigging",
+    "animation",
+    "lip-sync",
+    "mocap",
+    "blender",
+    "arkit",
+    "game-dev"
+  ],
+  "icon": ".claude-plugin/icon.png",
+  "network": {
+    "hosts": [
+      "pypi.org",
+      "files.pythonhosted.org",
+      "github.com",
+      "objects.githubusercontent.com",
+      "release-assets.githubusercontent.com",
+      "cdn.playwright.dev",
+      "playwright.download.prss.microsoft.com"
+    ]
+  }
+}

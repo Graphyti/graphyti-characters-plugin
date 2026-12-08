@@ -1,0 +1,12 @@
+{
+  "name": "graphyti",
+  "description": "Graphyti's plugins for Claude",
+  "owner": { "name": "Graphyti", "url": "https://github.com/Graphyti" },
+  "plugins": [
+    {
+      "name": "graphyti-characters",
+      "source": "./",
+      "description": "Rig, animate, lip-sync and webcam-mocap 3D characters locally with Blender."
+    }
+  ]
+}

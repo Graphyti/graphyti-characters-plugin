@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "graphyti-characters": {
+      "command": "uvx",
+      "args": ["graphyti-characters==1.0.0", "mcp"]
+    }
+  }
+}
