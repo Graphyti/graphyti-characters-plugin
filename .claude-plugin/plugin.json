@@ -21,16 +21,5 @@
     "arkit",
     "game-dev"
   ],
-  "icon": ".claude-plugin/icon.png",
-  "network": {
-    "hosts": [
-      "pypi.org",
-      "files.pythonhosted.org",
-      "github.com",
-      "objects.githubusercontent.com",
-      "release-assets.githubusercontent.com",
-      "cdn.playwright.dev",
-      "playwright.download.prss.microsoft.com"
-    ]
-  }
+  "icon": ".claude-plugin/icon.png"
 }

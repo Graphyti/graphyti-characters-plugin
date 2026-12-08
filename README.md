@@ -22,6 +22,25 @@ From the plugin directory in Claude, or in Claude Code:
 ```
 Then ask: *"Get started with Graphyti Characters."* Claude checks your Blender and walks you through anything missing.
 
+## Other MCP clients
+
+Graphyti Characters is a standard local (stdio) MCP server, so it also works without the plugin. The command is `uvx`
+with the arguments `graphyti-characters mcp`.
+
+**Claude Code, without the plugin:**
+```
+claude mcp add graphyti-characters -- uvx graphyti-characters mcp
+```
+
+**Claude Desktop** (Settings → Developer → Edit Config, `claude_desktop_config.json`), **Cursor** (`~/.cursor/mcp.json`)
+and other clients that use the same format:
+```json
+{ "mcpServers": { "graphyti-characters": { "command": "uvx", "args": ["graphyti-characters", "mcp"] } } }
+```
+
+Restart the app afterwards. If it can't find `uvx` (common for desktop apps on a Mac), put its full path as the command:
+the output of `which uvx` on a Mac, or `where uvx` on Windows.
+
 ## What it runs and downloads
 
 The plugin itself is only this configuration. When Claude starts it, it runs `uvx graphyti-characters==1.0.0 mcp`:
