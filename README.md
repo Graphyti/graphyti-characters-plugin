@@ -4,6 +4,10 @@ Rig any 3D character (body and an ARKit face) in minutes, animate it with a moti
 webcam, face presets or a voice clip, and export it for Unity, Unreal, Godot or Blender. You ask Claude; Graphyti
 Characters does the work on your computer, with Blender.
 
+[![Graphyti Characters demo: rig, animate and webcam face mocap, all from Claude](https://img.youtube.com/vi/4v_n3_kDzhc/maxresdefault.jpg)](https://youtu.be/4v_n3_kDzhc)
+
+**[Watch the 1-minute demo](https://youtu.be/4v_n3_kDzhc)**
+
 This plugin adds the Graphyti Characters MCP server to Claude Code and to Cowork sessions that run on your computer.
 It is a local server, so it doesn't run in claude.ai chat on the web.
 
