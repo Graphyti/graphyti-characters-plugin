@@ -1,7 +1,7 @@
 {
   "name": "graphyti-characters",
   "displayName": "Graphyti Characters",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Rig any 3D character (body and ARKit face), animate it, lip-sync it to a voice clip, drive its face from your webcam, and export GLB, FBX or .blend. Runs locally with Blender.",
   "author": {
     "name": "Graphyti",

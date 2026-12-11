@@ -43,13 +43,14 @@ the output of `which uvx` on a Mac, or `where uvx` on Windows.
 
 ## What it runs and downloads
 
-The plugin itself is only this configuration. When Claude starts it, it runs `uvx graphyti-characters==1.0.0 mcp`:
+The plugin itself is only this configuration. When Claude starts it, it runs `uvx graphyti-characters==1.0.1 mcp`:
 
 | When | What | From |
 |---|---|---|
 | First start | The `graphyti-characters` package (compiled) and its Python dependencies | pypi.org, files.pythonhosted.org |
 | First render, only if Google Chrome isn't installed | Chromium for rendering (about 150 MB) | cdn.playwright.dev, playwright.download.prss.microsoft.com |
 | First lip sync | Rhubarb Lip Sync (about 90 MB, checked against a pinned SHA-256) | github.com release downloads |
+| Only if you say yes to usage counting | Sends anonymous counts (see Privacy) | graphyti-usage.graphyti.workers.dev |
 
 On Apple Silicon Macs, macOS may ask to install Rosetta for lip sync.
 
@@ -57,9 +58,10 @@ On Apple Silicon Macs, macOS may ask to install Rosetta for lip sync.
 
 - Everything runs on your computer. Your characters, video, audio and face data never leave it.
 - The webcam viewer is served from your own machine (127.0.0.1), only while the server runs.
-- Anonymous usage counting is off unless you say yes, and even then the counts (tool name, duration, success, face
-  level, export format) are only written to `~/Graphyti/usage/counts.jsonl` on your computer. Nothing is sent
-  anywhere. Turn it off with `graphyti-characters usage off`.
+- Anonymous usage counting is off unless you say yes. If you do, the counts (tool name, duration, success, face
+  level, export format and target), with a random install id, the version and the OS family, are written to
+  `~/Graphyti/usage/counts.jsonl` and sent to Graphyti's counting server, which keeps no IP addresses. Never files,
+  paths, images, audio, video, face data or names. Turn it off with `graphyti-characters usage off`.
 - Your work is saved in `~/Graphyti/characters/`.
 
 ## More
